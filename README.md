@@ -44,10 +44,6 @@ is in `part3_juice_shop/evidence/`.
 
 ---
 
-## What to send — checklist
-- [x] **Code + README on how to run** — this folder (ready to push to GitHub whenever you choose; not uploaded here on purpose).
-- [ ] **Screen recording (<=5 min) of Parts 1, 2, 3 working** — yours to record; see `VIDEO-PLAN.md`.
-- [x] **Note on what you wrote vs. what AI helped with** — `AI-USE-NOTE.md`.
 
 ## How each requirement is met
 | Brief asks for | Where |
